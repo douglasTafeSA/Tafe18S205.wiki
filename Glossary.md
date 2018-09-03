@@ -1,4 +1,4 @@
-# Gloassary of Terms
+# Glossary of Terms
 
 ***
 * [HOME](Home)
