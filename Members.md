@@ -1,4 +1,3 @@
-# Member Structure
 Start_Finance's Members structure is based on the SCRUM AGILE methodology.
 
 ### KT Lau - Director & Stakeholder
