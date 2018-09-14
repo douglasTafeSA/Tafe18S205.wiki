@@ -1,5 +1,3 @@
-# Glossary of Terms
-***
 ## SCRUM
 ### Scrum Master
 In Start_Finance the scrum master is a member of the agile development team. Team members report to the scrum master at the end of each sprint. The scrum master provides feedback and resolves issues that have occurred throughout the sprint.
