@@ -1,5 +1,3 @@
-# Start_Finance
-
 ### Application Definition
 Start Finance is a set of financial and organisation tools developed in an open source environment. The existing application is only partially completed. The goal for Start_Finance is to use the open source community to further develop the application.
 
