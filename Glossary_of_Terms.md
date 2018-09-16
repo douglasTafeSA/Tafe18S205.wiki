@@ -30,18 +30,19 @@ Personal Info is required to maintain PersonalID, FirstName, LastName, DOB, Gend
 ### Personal ID 
 `public int PersonalID { get; set; }`
 
+Personal ID associated with the person.
 ### FirstName 
 `public string FirstName { get; set; }`
 
-The users First Name
+The First Name of the person with relation to their Personal ID.
 ### LastName
 `public string LastName { get; set; }`
 
-The users Last Name
+The Last Name of the person connected to their Personal ID.
 ### DOB
 `public DateTime DOB { get; set; }`
 
-The users Date of Birth
+The Date of Birth of the person with relation to their Personal ID.
 ### Gender
 `public string Gender { get; set; }`
 
@@ -49,8 +50,8 @@ The users Gender
 ### Email Address
 `public string EmailAddress { get; set; }`
 
-The users Email Address
+The Email Address of the person with relation to their Personal ID.
 ### Mobile Phone
-`public_ _string_ MobilePhone { get; set; }`
+`public string MobilePhone { get; set; }`
 
-The users Phone number
+The Phone number of the person with relation to their Personal ID.
