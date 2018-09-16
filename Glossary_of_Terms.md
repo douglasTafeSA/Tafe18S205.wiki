@@ -26,13 +26,16 @@ The expected price of the item.
 ***
 ## Personal Info
 A form which maintains (adds, updates and deletes) personal info.
-Personal Info is required to maintain a personInfoID, firstName, lastName, DOB, gender, emailAddress and phoneNumber.
+Personal Info is required to maintain PersonalID, FirstName, LastName, DOB, Gender, EmailAddress and MobilePhone.
+### Personal ID 
+`public int PersonalID { get; set; }`
+
 ### FirstName 
-`public string firstName { get; set; }`
+`public string FirstName { get; set; }`
 
 The users First Name
 ### LastName
-`public string lastName { get; set; }`
+`public string LastName { get; set; }`
 
 The users Last Name
 ### DOB
@@ -41,9 +44,10 @@ The users Last Name
 The users Date of Birth
 ### Gender
 `public string Gender { get; set; }`
-The users gender
+
+The users Gender
 ### Email Address
-`public string emailAddress { get; set; }`
+`public string EmailAddress { get; set; }`
 
 The users Email Address
 ### Mobile Phone
