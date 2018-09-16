@@ -46,7 +46,7 @@ The Date of Birth of the person with relation to their Personal ID.
 ### Gender
 `public string Gender { get; set; }`
 
-The users Gender
+The Gender of the person with relation to their Personal ID.
 ### Email Address
 `public string EmailAddress { get; set; }`
 
