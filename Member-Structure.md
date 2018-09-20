@@ -5,8 +5,8 @@ The primary stakeholder and Director provides the major project definitions and 
 
 ### Douglas Hudson Walker - Developer, Scrum Master
 Oversees the development of Start_Finance. Team members report their progress to the [Scrum Master](Glossary)
- at the end of each [sprint](Glossary). Primary developer on the Shopping_List feature branch.
+ at the end of each [sprint](Glossary_of_Terms). Primary developer on the Shopping_List feature branch.
 
 ### Markus Ooi Zong Xian - Developer, Team Member
 Primary developer on the Personal_Info feature branch. Reports to the [Scrum Master](Glossary)
- at the end of each [sprint](Glossary).
+ at the end of each [sprint](Glossary_of_Terms).
