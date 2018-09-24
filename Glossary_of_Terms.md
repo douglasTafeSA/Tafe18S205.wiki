@@ -43,6 +43,10 @@ The Last Name of the person connected to their Personal ID.
 `public DateTime DOB { get; set; }`
 
 The Date of Birth of the person with relation to their Personal ID.
+### DOBString
+`public string DOBString {get; set; }`
+
+The String containing the shortdate version of DOB. 
 ### Gender
 `public string Gender { get; set; }`
 
@@ -55,3 +59,7 @@ The Email Address of the person with relation to their Personal ID.
 `public string MobilePhone { get; set; }`
 
 The Phone number of the person with relation to their Personal ID.
+### ShortDate
+`public void convertDateToShortDate()`
+
+The method called to convert a string containing timedate to shortdate
