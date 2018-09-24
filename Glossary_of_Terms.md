@@ -59,7 +59,9 @@ The Email Address of the person with relation to their Personal ID.
 `public string MobilePhone { get; set; }`
 
 The Phone number of the person with relation to their Personal ID.
-### ShortDate
+### Convert to ShortDate
 `public void convertDateToShortDate()`
 
 The method called to convert a string containing timedate to shortdate
+### ShortDate
+The shortdate is a string where only the day, month and year are stored as opposed to using a datetime where day,month,year, hour, minutes and seconds are stored. 
